@@ -1,5 +1,7 @@
 # debug-external-first
 
+(Tiếng Việt: [README.vi.md](README.vi.md).)
+
 A media server I was running hung for ten hours. I read the code, reread it,
 added logging, blamed my own setup. The code was fine. One line named a model
 the provider had quietly retired weeks before, and the answer had been sitting
